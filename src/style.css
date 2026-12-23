@@ -85,3 +85,5 @@ header>.brand{order:3}header>nav{order:2}header>.top-cta{order:1}
 footer>.brand{order:3}footer>span{order:2}footer>.back-top{order:1}
 .brand{font-family:'Great Vibes',cursive;font-size:25px;line-height:1.05;letter-spacing:.15px}.brand i{font-family:'Great Vibes',cursive;font-size:25px;font-weight:400}.brandmark{font-family:'Great Vibes',cursive;font-size:30px;font-style:normal}.brand small{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:10px;line-height:1.5}
 @media(max-width:800px){.brand{font-size:22px}.brand i{font-size:22px}}
+.section-kicker{display:inline-flex;align-items:center;gap:5px}.section-kicker svg{color:#d46d88;stroke-width:2.2}
+.heading>span.eyebrow{font-size:13px;line-height:1.5;letter-spacing:0;color:#b75c74}
