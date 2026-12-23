@@ -29,10 +29,17 @@ jobs:
         run: npm ci
       - name: Build site
         run: npm run build
-      - name: Upload Pages artifact
+      - name: Verify production output
+        run: |
+          test -s dist/index.html
+          test -d dist/assets
+          grep -q '/marioma_for_sweets/assets/.*\.js' dist/index.html
+          grep -q '/marioma_for_sweets/assets/.*\.css' dist/index.html
+          test -s dist/images/marioma-hero.jpeg
+      - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: ./dist
 
   deploy:
     environment:
